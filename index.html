@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BushTech – Bušilica</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script>
+(function(){ emailjs.init("aJrjp9knMmLQh2u63"); })();
+</script>
+<style>
+body{ margin:0; font-family:Arial, Helvetica, sans-serif; font-size:20px; background:#ffd6e7; display:flex; }
+/* SIDEBAR */
+.navbar{ position:fixed; left:0; top:0; width:230px; height:100vh; background:#ff4fa3; color:white; display:flex; flex-direction:column; align-items:center; padding-top:30px; }
+.nav-logo{ font-size:22px; font-weight:bold; margin-bottom:40px; text-align:center; }
+.navbar .nav-logo img{ width:150px; border-radius:8px; margin-bottom:15px; }
+.nav-links{ list-style:none; padding:0; margin:0; width:100%; }
+.nav-links a{ display:block; padding:15px 25px; color:white; text-decoration:none; }
+.nav-links a:hover{ background:#ff6fa5; }
+/* CONTENT */
+main{ margin-left:230px; width:100%; }
+/* HEADER */
+header{ background:#ff6fa5; color:white; padding:80px 20px; text-align:center; }
+header img{ display:block; margin:0 auto 15px; width:120px; }
+/* SECTIONS */
+section{ max-width:1100px; margin:auto; padding:60px 20px; }
+h2{ margin-bottom:30px; }
+/* PRODUCT */
+.proizvod{ display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+.proizvod img{ width:100%; border-radius:12px; }
+/* KAKO RADI */
+.kako-radi-box{ background:white; padding:30px; border-radius:14px; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+/* AKTIVNOST */
+.aktivnost{ background:white; padding:25px; border-radius:14px; margin-bottom:30px; box-shadow:0 4px 15px rgba(0,0,0,0.1); display:grid; grid-template-columns:300px 1fr; gap:30px; }
+/* SLIDER */
+.slider{ position:relative; width:100%; height:220px; overflow:hidden; border-radius:12px; }
+.slider img{ width:100%; height:100%; object-fit:cover; display:none; }
+.slider img.active{ display:block; }
+.slider button{ position:absolute; top:50%; transform:translateY(-50%); background:rgba(0,0,0,0.5); color:white; border:none; font-size:22px; padding:6px 12px; cursor:pointer; }
+.slider .prev{left:8px;}
+.slider .next{right:8px;}
+/* KONTAKT */
+#kontakt{ background:#ff6fa5; }
+#kontakt form{ background:white; padding:30px; border-radius:12px; max-width:500px; margin:auto; }
+#kontakt input,#kontakt textarea{ width:100%; padding:10px; margin-bottom:15px; }
+#kontakt input[type="submit"]{ background:#ff85b3; color:white; border:none; cursor:pointer; }
+#emailStatus{ text-align:center; font-weight:bold; display:none; }
+/* FOOTER */
+footer{ background:#ff85b3; color:white; text-align:center; padding:25px; font-size:14px; }
+</style>
+</head>
+<body>
+<nav class="navbar">
+<div class="nav-logo">
+  <img src="bushtech-logo.png" alt="BushTech Logo">
+  BushTech
+</div>
+<ul class="nav-links">
+<li><a href="#proizvod">Proizvod</a></li>
+<li><a href="#kako-radi">Kako radi</a></li>
+<li><a href="#aktivnosti">Aktivnosti</a></li>
+<li><a href="#kontakt">Kontakt</a></li>
+</ul>
+</nav>
+<main>
+<header>
+  <img src="bushtech-logo.png" alt="BushTech Logo">
+  <h1>Bušilica</h1>
+  <p>Koristan alat</p>
+</header>
+<section id="proizvod">
+<h2>Naš proizvod</h2>
+<div class="proizvod">
+<img src="busilicca.jpeg">
+<div>
+<p> Bušilica koristi snažan elektromotor koji pretvara električnu energiju u rotaciono kretanje. Kada se uređaj uključi i pritisne prekidač, električna energija pokreće motor koji stvara veliku brzinu okretanja. Ovo rotaciono kretanje omogućava alatu da brzo i efikasno izvršava različite zadatke bušenja u različitim materijalima. </p>
+<p> Kućište bušilice izrađeno je od čvrste i izdržljive plastike koja štiti unutrašnje mehanizme uređaja. Plastično kućište ima prednost jer je lagano, otporno na udarce i omogućava lakše rukovanje alatom. Osim toga, ergonomski dizajn i protuklizna površina omogućavaju korisniku sigurnije držanje bušilice i veću kontrolu tokom rada. </p>
+<p> Integrisana zaštita sprječava pregrijavanje motora i produžava vijek trajanja uređaja. Ventilacioni otvori omogućavaju cirkulaciju zraka kroz motor, čime se smanjuje temperatura tokom rada. </p>
+<p> Zahvaljujući svojoj snazi, preciznosti i praktičnom dizajnu, bušilica je jedan od najvažnijih alata u industriji i kućnim radionicama. Može se koristiti za različite vrste radova, od jednostavnog bušenja rupa u plastici ili drvetu, pa sve do zahtjevnijih poslova u građevinarstvu. Njena svestranost i jednostavnost korištenja čine je veoma korisnim alatom za profesionalce, ali i za svakodnevne kućne popravke. </p>
+</div>
+</div>
+</section>
+<section id="kako-radi">
+<h2>Kako funkcioniše bušilica?</h2>
+<div class="kako-radi-box">
+<h3>Električni motor</h3>
+<p> Električna bušilica funkcioniše na principu elektromotora koji pretvara električnu energiju u rotacionu energiju. </p>
+<h3>Rotacija i stezna glava</h3>
+<p> Rotacija motora prenosi se na steznu glavu koja drži burgiju. </p>
+<h3>Regulacija brzine</h3>
+<p> Moderne bušilice imaju regulaciju brzine pomoću prekidača. </p>
+<h3>Udarni mehanizam</h3>
+<p> Kod tvrdih materijala poput betona koristi se udarni režim. </p>
+<h3>Hlađenje</h3>
+<p> Ventilacioni otvori omogućavaju hlađenje motora tokom rada. </p>
+</div>
+</section>
+<section id="aktivnosti">
+<h2>Aktivnosti firme</h2>
+<div id="aktivnostiContainer"></div>
+</section>
+<section id="kontakt">
+<h2 style="text-align:center;color:white;">Kontakt</h2>
+<form id="contact-form">
+<input type="hidden" name="contact_number">
+<input type="text" name="user_name" placeholder="Ime i prezime" required>
+<input type="email" name="user_email" placeholder="Email" required>
+<textarea name="message" placeholder="Poruka" required></textarea>
+<input type="submit" value="Pošalji">
+</form>
+<p id="emailStatus"></p>
+</section>
+<footer>
+© <span id="year"></span> Lejla Ejmen Amna<br> JU Srednja ekonomska škola Sarajevo
+</footer>
+</main>
+
+<script>document.getElementById("year").innerText=new Date().getFullYear();</script>
+<script>
+window.onload=function(){
+const status=document.getElementById("emailStatus");
+document.getElementById("contact-form").addEventListener("submit",function(e){
+e.preventDefault();
+this.contact_number.value=Math.random()*100000|0;
+emailjs.sendForm("service_3rh9phi","template_ci94lak",this)
+.then(()=>{ status.style.display="block"; status.style.color="lime"; status.innerHTML="✅ Email poslan"; this.reset(); },
+()=>{ status.style.display="block"; status.style.color="red"; status.innerHTML="❌ Greška"; });
+});
+}
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+import { getFirestore, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
+
+const firebaseConfig={
+apiKey:"AIzaSyDUSbVg_BSJC0f_EkPtvF4OxPVvbcHp0SU",
+authDomain:"lejlaaa-5dede.firebaseapp.com",
+projectId:"lejlaaa-5dede",
+storageBucket:"lejlaaa-5dede.firebasestorage.app",
+messagingSenderId:"218111570707",
+appId:"1:218111570707:web:ee78fcfb28a2e35106e0e6"
+};
+
+const app=initializeApp(firebaseConfig);
+const db=getFirestore(app);
+const container=document.getElementById("aktivnostiContainer");
+
+// Funkcija za prikaz aktivnosti
+function createHTML(data){
+  const imgs=(data.slike||[]).map((u,i)=>`<img src="${u}" class="${i==0?'active':''}">`).join("");
+  const txt=(data.tekst||[]).map(p=>`<p>${p}</p>`).join("");
+  return `<div class="aktivnost">
+  <div class="slider">${imgs}<button class="prev">‹</button><button class="next">›</button></div>
+  <div class="tekst"><h3>${data.naslov}</h3>${txt}</div>
+  </div>`;
+}
+
+function initSliders(){
+  document.querySelectorAll(".slider").forEach(sl=>{
+    const imgs=sl.querySelectorAll("img");
+    let i=0;
+    sl.querySelector(".next").onclick=()=>{i=(i+1)%imgs.length; show();}
+    sl.querySelector(".prev").onclick=()=>{i=(i-1+imgs.length)%imgs.length; show();}
+    function show(){ imgs.forEach(im=>im.classList.remove("active")); imgs[i].classList.add("active"); }
+  });
+}
+
+// Učitavanje aktivnosti iz Firestore
+async function load(){
+  const snap=await getDocs(collection(db,"aktivnosti"));
+  snap.forEach(d=>container.innerHTML+=createHTML(d.data()));
+  initSliders();
+}
+load();
+</script>
+</body>
+</html>
